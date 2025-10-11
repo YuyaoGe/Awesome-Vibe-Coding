@@ -55,7 +55,9 @@ Building upon this formalization, we synthesize existing practices into five dis
     - [🔁 Self-Refinement Feedback](#-self-refinement-feedback)
 
 ## 🔗 Related Survey
+
 ## 🏗️ Definition of Vibe Coding
+
 ## 🤔 Why Vibe Coding?
 ## 📋 Vibe Coding Development Models
 ## 🧠 Large Language Models for Coding
