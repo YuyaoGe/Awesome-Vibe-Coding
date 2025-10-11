@@ -59,41 +59,24 @@ Our work provides the first comprehensive and systematic review of Vibe Coding w
 ## 🧠 Large Language Models for Coding
 
 <ul>
-    <li><i><b>Competition-level code generation with AlphaCode</b></i>, Li et al., <a href="https://arxiv.org/abs/2203.07814" target="_blank"><img src="https://img.shields.io/badge/arXiv-2022.02-red" alt="arXiv Badge"></a></li>
-    
-    <li><i><b>CodeGen: An open large language model for code with multi-turn program synthesis</b></i>, Nijkamp et al., <a href="https://arxiv.org/abs/2203.13474" target="_blank"><img src="https://img.shields.io/badge/arXiv-2022.03-red" alt="arXiv Badge"></a></li>
-    
-    <li><i><b>SantaCoder: don't reach for the stars!</b></i>, Allal et al., <a href="https://arxiv.org/abs/2301.03988" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.01-red" alt="arXiv Badge"></a></li>
-    
-    <li><i><b>StarCoder: may the source be with you!</b></i>, Li et al., <a href="https://arxiv.org/abs/2305.06161" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.05-red" alt="arXiv Badge"></a></li>
-    
-    <li><i><b>CodeT5+: Open code large language models for code understanding and generation</b></i>, Wang et al., <a href="https://arxiv.org/abs/2305.07922" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.05-red" alt="arXiv Badge"></a></li>
-    
-    <li><i><b>WizardCoder: Empowering code large language models with evol-instruct</b></i>, Luo et al., <a href="https://arxiv.org/abs/2306.08568" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.06-red" alt="arXiv Badge"></a></li>
-    
-    <li><i><b>CodeGemma: Open code models based on Gemma</b></i>, CodeGemma Team et al., <a href="https://arxiv.org/abs/2406.11409" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.06-red" alt="arXiv Badge"></a></li>
-    
-    <li><i><b>Code Llama: Open foundation models for code</b></i>, Roziere et al., <a href="https://arxiv.org/abs/2308.12950" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.08-red" alt="arXiv Badge"></a></li>
-    
-    <li><i><b>Magicoder: Empowering code generation with OSS-Instruct</b></i>, Wei et al., <a href="https://arxiv.org/abs/2312.02120" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.12-red" alt="arXiv Badge"></a></li>
-    
-    <li><i><b>DeepSeek-Coder: When the Large Language Model Meets Programming--The Rise of Code Intelligence</b></i>, Guo et al., <a href="https://arxiv.org/abs/2401.14196" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.01-red" alt="arXiv Badge"></a></li>
-    
-    <li><i><b>StarCoder 2 and the Stack v2: The next generation</b></i>, Lozhkov et al., <a href="https://arxiv.org/abs/2402.19173" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.02-red" alt="arXiv Badge"></a></li>
-    
-    <li><i><b>DeepSeek-Coder-V2: Breaking the barrier of closed-source models in code intelligence</b></i>, Zhu et al., <a href="https://arxiv.org/abs/2406.11931" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.06-red" alt="arXiv Badge"></a></li>
-    
-    <li><i><b>Qwen2.5-Coder Technical Report</b></i>, Hui et al., <a href="https://arxiv.org/abs/2409.12186" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.09-red" alt="arXiv Badge"></a></li>
-    
-    <li><i><b>OpenCoder: The Open Cookbook for Top-Tier Code Large Language Models</b></i>, Huang et al., <a href="https://arxiv.org/abs/2411.04905" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.11-red" alt="arXiv Badge"></a></li>
-    
-    <li><i><b>Codestral 25.01</b></i>, Mistral AI, <a href="https://mistral.ai/news/codestral/" target="_blank"><img src="https://img.shields.io/badge/Blog-2025.01-blue" alt="Blog Badge"></a></li>
-    
-    <li><i><b>Code-R1: Reproducing R1 for Code with Reliable Rewards</b></i>, Liu and Zhang, <a href="https://github.com/ganler/code-r1" target="_blank"><img src="https://img.shields.io/badge/GitHub-2025.05-green" alt="GitHub Badge"></a></li>
-    
-    <li><i><b>Qwen3 Technical Report</b></i>, Qwen Team, <a href="https://arxiv.org/abs/2505.09388" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.05-red" alt="arXiv Badge"></a></li>
-    
-    <li><i><b>CWM: An Open-Weights LLM for Research on Code Generation with World Models</b></i>, Meta FAIR CodeGen Team, <a href="https://arxiv.org/abs/2510.02387" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.09-red" alt="arXiv Badge"></a></li>
+<li><i><b>Competition-level code generation with AlphaCode</b></i>, Li et al., <a href="https://arxiv.org/abs/2203.07814" target="_blank"><img src="https://img.shields.io/badge/arXiv-2022.02-red" alt="arXiv Badge"></a></li>
+<li><i><b>CodeGen: An open large language model for code with multi-turn program synthesis</b></i>, Nijkamp et al., <a href="https://arxiv.org/abs/2203.13474" target="_blank"><img src="https://img.shields.io/badge/arXiv-2022.03-red" alt="arXiv Badge"></a></li>
+<li><i><b>SantaCoder: don't reach for the stars!</b></i>, Allal et al., <a href="https://arxiv.org/abs/2301.03988" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>StarCoder: may the source be with you!</b></i>, Li et al., <a href="https://arxiv.org/abs/2305.06161" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.05-red" alt="arXiv Badge"></a></li>
+<li><i><b>CodeT5+: Open code large language models for code understanding and generation</b></i>, Wang et al., <a href="https://arxiv.org/abs/2305.07922" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.05-red" alt="arXiv Badge"></a></li>
+<li><i><b>WizardCoder: Empowering code large language models with evol-instruct</b></i>, Luo et al., <a href="https://arxiv.org/abs/2306.08568" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.06-red" alt="arXiv Badge"></a></li>
+<li><i><b>CodeGemma: Open code models based on Gemma</b></i>, CodeGemma Team et al., <a href="https://arxiv.org/abs/2406.11409" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.06-red" alt="arXiv Badge"></a></li>
+<li><i><b>Code Llama: Open foundation models for code</b></i>, Roziere et al., <a href="https://arxiv.org/abs/2308.12950" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.08-red" alt="arXiv Badge"></a></li>
+<li><i><b>Magicoder: Empowering code generation with OSS-Instruct</b></i>, Wei et al., <a href="https://arxiv.org/abs/2312.02120" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.12-red" alt="arXiv Badge"></a></li>
+<li><i><b>DeepSeek-Coder: When the Large Language Model Meets Programming--The Rise of Code Intelligence</b></i>, Guo et al., <a href="https://arxiv.org/abs/2401.14196" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>StarCoder 2 and the Stack v2: The next generation</b></i>, Lozhkov et al., <a href="https://arxiv.org/abs/2402.19173" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.02-red" alt="arXiv Badge"></a></li>
+<li><i><b>DeepSeek-Coder-V2: Breaking the barrier of closed-source models in code intelligence</b></i>, Zhu et al., <a href="https://arxiv.org/abs/2406.11931" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.06-red" alt="arXiv Badge"></a></li>
+<li><i><b>Qwen2.5-Coder Technical Report</b></i>, Hui et al., <a href="https://arxiv.org/abs/2409.12186" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.09-red" alt="arXiv Badge"></a></li>
+<li><i><b>OpenCoder: The Open Cookbook for Top-Tier Code Large Language Models</b></i>, Huang et al., <a href="https://arxiv.org/abs/2411.04905" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>Codestral 25.01</b></i>, Mistral AI, <a href="https://mistral.ai/news/codestral/" target="_blank"><img src="https://img.shields.io/badge/Blog-2025.01-blue" alt="Blog Badge"></a></li>
+<li><i><b>Code-R1: Reproducing R1 for Code with Reliable Rewards</b></i>, Liu and Zhang, <a href="https://github.com/ganler/code-r1" target="_blank"><img src="https://img.shields.io/badge/GitHub-2025.05-green" alt="GitHub Badge"></a></li>
+<li><i><b>Qwen3 Technical Report</b></i>, Qwen Team, <a href="https://arxiv.org/abs/2505.09388" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.05-red" alt="arXiv Badge"></a></li>
+<li><i><b>CWM: An Open-Weights LLM for Research on Code Generation with World Models</b></i>, Meta FAIR CodeGen Team, <a href="https://arxiv.org/abs/2510.02387" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.09-red" alt="arXiv Badge"></a></li>
 </ul>
 
 ---
