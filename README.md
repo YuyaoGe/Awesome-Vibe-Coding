@@ -13,7 +13,8 @@
 
 <!-- > 📄 **Our comprehensive survey paper on Vibe Coding is now published!** Check out our latest academic insights and theoretical foundations. -->
 
-A comprehensive survey and collection of resources on **Vibe Coding with Large Language Models** - the paradigm shift from code generation assistance to autonomous coding agents enabling outcome-oriented development.
+
+Our work provides the first comprehensive review of Vibe Coding with large language models. Through systematic analysis of 1000+ research papers, we survey the entire Vibe Coding ecosystem, examining critical infrastructure components including LLM architectures for code, coding agent capabilities, development environments, and feedback mechanisms. 
 
 ---
 
@@ -21,10 +22,11 @@ A comprehensive survey and collection of resources on **Vibe Coding with Large L
 
 The advancement of large language models (LLMs) has catalyzed a paradigm shift from code generation assistance to autonomous Coding Agents, enabling a novel development methodology termed "Vibe Coding" where developers validate AI-generated implementations through outcome observation rather than line-by-line code comprehension. 
 
-We introduce Vibe Coding as a formal discipline, formalizing it through a Constrained Markov Decision Process that captures the dynamic triadic relationship among human developers, software projects, and coding agents.
-Building upon this formalization, we synthesize existing practices into five distinct development models: Unconstrained Automation, Iterative Conversational Collaboration, Planning-Driven, Test-Driven, and Context-Enhanced Models, providing the first comprehensive taxonomy in this domain. 
+**We introduce Vibe Coding as a formal discipline, formalizing it through a Constrained Markov Decision Process that captures the dynamic triadic relationship among human developers, software projects, and coding agents.**
 
-Our work provides the first comprehensive and systematic review of Vibe Coding with large language models, establishing both theoretical foundations and practical frameworks for this transformative development approach. Through systematic analysis of 1000+ research papers, we survey the entire Vibe Coding ecosystem, examining critical infrastructure components including LLM architectures for code, coding agent capabilities, development environments, and feedback mechanisms. 
+Building upon this formalization, we synthesize existing practices into five distinct development models: **Unconstrained Automation, Iterative Conversational Collaboration, Planning-Driven, Test-Driven, and Context-Enhanced Models**, providing the first comprehensive taxonomy in this domain. 
+
+
 ---
 
 ## 📚 Table of Contents
@@ -37,15 +39,27 @@ Our work provides the first comprehensive and systematic review of Vibe Coding w
   - [📋 Vibe Coding Development Models](#-vibe-coding-development-models)
   - [🧠 Large Language Models for Coding](#-large-language-models-for-coding)
   - [🤖 LLM-based Coding Agent](#-llm-based-coding-agent)
+    - [🎯 Decomposition and Planning Capability](#-decomposition-and-planning-capability)
+    - [💾 Memory Mechanism](#-memory-mechanism)
+    - [⚡ Action Execution](#-action-execution)
+    - [🔍 Reflection: Iteration, Validation, and Debugging](#-reflection-iteration-validation-and-debugging)
+    - [🤝 Agent Collaboration](#-agent-collaboration)
   - [🛠️ Development Environment of Coding Agent](#️-development-environment-of-coding-agent)
+    - [🔒 Isolated Execution Runtime Environment](#-isolated-execution-runtime-environment)
+    - [💻 Interactive Development Interface Environment](#-interactive-development-interface-environment)
+    - [🌐 Distributed Orchestration Platform Environment](#-distributed-orchestration-platform-environment)
   - [🔄 Feedback Mechanisms](#-feedback-mechanisms)
+    - [⚙️ Compiler Feedback](#️-compiler-feedback)
+    - [🏃 Execution Feedback](#-execution-feedback)
+    - [👤 Human Feedback](#-human-feedback)
+    - [🔁 Self-Refinement Feedback](#-self-refinement-feedback)
 
 ## 🔗 Related Survey
 ## 🏗️ Definition of Vibe Coding
 ## 🤔 Why Vibe Coding?
 ## 📋 Vibe Coding Development Models
 ## 🧠 Large Language Models for Coding
-
+<!-- <b>Models</b> -->
 <ul>
 <li><i><b>Competition-level code generation with AlphaCode</b></i>, Yujia Li, David Choi, Junyoung Chung, Nate Kushman, Julian Schrittwieser, Rémi Leblond, Tom Eccles, James Keeling, Felix Gimeno, Agustin Dal Lago, Thomas Hubert, Peter Choy, Cyprien de Masson d'Autume, Igor Babuschkin, Xinyun Chen, Po-Sen Huang, Johannes Welbl, Sven Gowal, Alexey Cherepanov, James Molloy, Daniel J. Mankowitz, Esme Sutherland Robson, Pushmeet Kohli, Nando de Freitas, Koray Kavukcuoglu, Oriol Vinyals, <a href="https://arxiv.org/abs/2203.07814" target="_blank"><img src="https://img.shields.io/badge/arXiv-2022.02-red" alt="arXiv Badge"></a></li>
 <li><i><b>CodeGen: An open large language model for code with multi-turn program synthesis</b></i>, Erik Nijkamp, Bo Pang, Hiroaki Hayashi, Lifu Tu, Huan Wang, Yingbo Zhou, Silvio Savarese, Caiming Xiong, <a href="https://arxiv.org/abs/2203.13474" target="_blank"><img src="https://img.shields.io/badge/arXiv-2022.03-red" alt="arXiv Badge"></a></li>
@@ -71,6 +85,25 @@ Our work provides the first comprehensive and systematic review of Vibe Coding w
 
 ## 🤖 LLM-based Coding Agent
 
+
+### 🎯 Decomposition and Planning Capability
+### 💾 Memory Mechanism
+### ⚡ Action Execution
+### 🔍 Reflection: Iteration, Validation, and Debugging
+### 🤝 Agent Collaboration
+
+---
+
 ## 🛠️ Development Environment of Coding Agent
 
+### 🔒 Isolated Execution Runtime Environment
+### 💻 Interactive Development Interface Environment
+### 🌐 Distributed Orchestration Platform Environment
+
+
 ## 🔄 Feedback Mechanisms
+
+### ⚙️ Compiler Feedback
+### 🏃 Execution Feedback
+### 👤 Human Feedback
+### 🔁 Self-Refinement Feedback
