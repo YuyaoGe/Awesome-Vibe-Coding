@@ -108,5 +108,91 @@ Building upon this formalization, we synthesize existing practices into five dis
 
 ### ⚙️ Compiler Feedback
 ### 🏃 Execution Feedback
+
+<ul>
+<li><i><b>PerfCodeGen: Improving Performance of LLM Generated Code with Execution Feedback</b></i>, Yun Peng, Akhilesh Deepak Gotmare, Michael Lyu, Caiming Xiong, Silvio Savarese, Doyen Sahoo, <a href="https://arxiv.org/abs/2412.03578" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.12-red" alt="arXiv Badge"></a>
+    <a href="https://github.com/SalesforceAIResearch/perfcodegen" target="_blank">
+        <img src="https://img.shields.io/github/stars/SalesforceAIResearch/perfcodegen.svg?style=social" alt="GitHub stars">
+    </a>
+</li>
+<li><i><b>You Name It, I Run It: An LLM Agent to Execute Tests of Arbitrary Projects</b></i>, Islem Bouzenia, Michael Pradel, <a href="https://arxiv.org/abs/2412.10133" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.12-red" alt="arXiv Badge"></a></li>
+<li><i><b>LLM-based Unit Test Generation for Dynamically-Typed Programs</b></i>, Runlin Liu, Zhe Zhang, Yunge Hu, Yuhang Lin, Xiang Gao, Hailong Sun, <a href="https://arxiv.org/abs/2503.14000" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.03-red" alt="arXiv Badge"></a></li>
+<li><i><b>ProjectTest: A Project-level LLM Unit Test Generation Benchmark and Impact of Error Fixing Mechanisms</b></i>, Yibo Wang, Congying Xia, Wenting Zhao, Jiangshu Du, Chunyu Miao, Zhongfen Deng, Philip S. Yu, Chen Xing, <a href="https://arxiv.org/abs/2502.06556" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.02-red" alt="arXiv Badge"></a></li>
+<li><i><b>Large Language Model Guided Self-Debugging Code Generation</b></i>, Muntasir Adnan, Zhiwei Xu, Carlos C. N. Kuhn, <a href="https://arxiv.org/abs/2502.02928v2" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.02-red" alt="arXiv Badge"></a></li>
+<li><i><b>Aster: Natural and multi-language unit
+test generation with llms</b></i>, Rangeet Pan, Myeongsoo Kim, Rahul Krishna, Raju Pavuluri, Saurabh Sinha, <a href="https://arxiv.org/abs/2409.03093" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.03-red" alt="arXiv Badge"></a></li>
+<li><i><b>CodeT: Code generation with generated tests</b></i>, Bei Chen, Fengji Zhang, Anh Nguyen, Daoguang Zan, Zeqi Lin, Jian-Guang Lou, Weizhu Chen, <a href="https://arxiv.org/abs/2207.10397" target="_blank"><img src="https://img.shields.io/badge/arXiv-2022.07-red" alt="arXiv Badge"></a></li>
+<li><i><b>Structured prompting and feedback-guided reasoning with LLMs for data interpretation</b></i>, Amit Rath, <a href="https://arxiv.org/abs/2505.01636v1" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.05-red" alt="arXiv Badge"></a></li>
+<li><i><b>From misuse to mastery: Enhancing code generation with knowledge-driven AI chaining</b></i>, Xiaoxue Ren, Xinyuan Ye, Dehai Zhao, Zhenchang Xing, Xiaohu Yang, <a href="https://arxiv.org/abs/2309.15606" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.09-red" alt="arXiv Badge"></a></li>
+<li><i><b>LLM-based unit test generation via property retrieval</b></i>, Zhe Zhang, Xingyu Liu, Yuanzhang Lin, Xiang Gao, Hailong Sun, Yuan Yuan, <a href="https://arxiv.org/abs/2410.13542" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.10-red" alt="arXiv Badge"></a></li>
+<li><i><b>Seeker: Enhancing exception handling in code with LLM-based multi-agent approach</b></i>, Xuanming Zhang, Yuxuan Chen, Yuan Yuan, Minlie Huang, <a href="https://arxiv.org/abs/2410.06949" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.10-red" alt="arXiv Badge"></a>
+    <a href="https://github.com/XMZhangAI/Seeker" target="_blank">
+        <img src="https://img.shields.io/github/stars/XMZhangAI/Seeker.svg?style=social" alt="GitHub stars">
+    </a>
+</li>
+<li><i><b>Automated unit test improvement using large language models at Meta </b></i>, N. Alshahwan, Jubin Chheda, Anastasia Finogenova, Beliz Gokkaya, Mark Harman, Inna Harper, Alexandru Marginean, Shubho Sengupta, Eddy Wang, <a href="https://arxiv.org/abs/2402.09171" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.02-red" alt="arXiv Badge"></a></li>
+<li><i><b>LLM as runtime error handler: A promising pathway to adaptive self-healing of software systems</b></i>, Zhensu Sun, Haotian Zhu, Bowen Xu, Xiaoning Du, Li Li, David Lo, <a href="https://arxiv.org/abs/2408.01055" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.08-red" alt="arXiv Badge"></a></li>
+<li><i><b>On the potential of agentic workflows for animal training plan generation</b></i>, Jörg Schultz, <a href="https://www.frontiersin.org/articles/10.3389/fvets.2025.1563233/full" target="_blank"><img src="https://img.shields.io/badge/Frontiers-2025-blue" alt="Journal Badge"></a></li>
+<li><i><b>CodeT: Code generation with generated tests</b></i>, Bei Chen, Fengji Zhang, Anh Nguyen, Daoguang Zan, Zeqi Lin, Jian-Guang Lou, Weizhu Chen, <a href="https://arxiv.org/abs/2207.10397" target="_blank"><img src="https://img.shields.io/badge/arXiv-2022.07-red" alt="arXiv Badge"></a></li>
+<li><i><b>Structured prompting and feedback-guided reasoning with LLMs for data interpretation</b></i>, Amit Rath, <a href="https://arxiv.org/abs/2505.01636v1" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.05-red" alt="arXiv Badge"></a></li>
+<li><i><b>From misuse to mastery: Enhancing code generation with knowledge-driven AI chaining</b></i>, Xiaoxue Ren, Xinyuan Ye, Dehai Zhao, Zhenchang Xing, Xiaohu Yang, <a href="https://arxiv.org/abs/2309.15606" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.09-red" alt="arXiv Badge"></a></li>
+<li><i><b>LLM-based unit test generation via property retrieval</b></i>, Zhe Zhang, Xingyu Liu, Yuanzhang Lin, Xiang Gao, Hailong Sun, Yuan Yuan, <a href="https://arxiv.org/abs/2410.13542" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.10-red" alt="arXiv Badge"></a></li>
+<li><i><b>Seeker: Enhancing exception handling in code with LLM-based multi-agent approach</b></i>, Xuanming Zhang, Yuxuan Chen, Yuan Yuan, Minlie Huang, <a href="https://arxiv.org/abs/2410.06949" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.10-red" alt="arXiv Badge"></a></li>
+<li><i><b>Automated unit test improvement using large language models at Meta </b></i>, N. Alshahwan, Jubin Chheda, Anastasia Finogenova, Beliz Gokkaya, Mark Harman, Inna Harper, Alexandru Marginean, Shubho Sengupta, Eddy Wang, <a href="https://arxiv.org/abs/2402.09171" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.02-red" alt="arXiv Badge"></a></li>
+<li><i><b>LLM as runtime error handler: A promising pathway to adaptive self-healing of software systems</b></i>, Zhensu Sun, Haotian Zhu, Bowen Xu, Xiaoning Du, Li Li, David Lo, <a href="https://arxiv.org/abs/2408.01055" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.08-red" alt="arXiv Badge"></a></li>
+<li><i><b>On the potential of agentic workflows for animal training plan generation</b></i>, Jörg Schultz, <a href="https://www.frontiersin.org/articles/10.3389/fvets.2025.1563233/full" target="_blank"><img src="https://img.shields.io/badge/Frontiers-2025-blue" alt="Journal Badge"></a></li>
+</ul>
+
+
+
+
 ### 👤 Human Feedback
+
+<ul>
+<li><i><b>Grounded Copilot: How programmers interact with code-generating models</b></i>, Shraddha Barke, Michael B. James, Nadia Polikarpova, <a href="https://arxiv.org/abs/2206.15000" target="_blank"><img src="https://img.shields.io/badge/arXiv-2022.06-red" alt="arXiv Badge"></a></li>
+<li><i><b>Iterative resolution of prompt ambiguities using a progressive cutting-search approach</b></i>, Fabrizio Marozzo, <a href="https://arxiv.org/abs/2505.02952" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.05-red" alt="arXiv Badge"></a></li>
+<li><i><b>Deep Sets</b></i>, M. Zaheer, Satwik Kottur, Siamak Ravanbakhsh, Barnabás Póczos, Ruslan Salakhutdinov, Alex Smola, <a href="https://arxiv.org/abs/1703.06114v3" target="_blank"><img src="https://img.shields.io/badge/arXiv-2017.03-red" alt="arXiv Badge"></a></li>
+<li><i><b>MA-RLHF: Reinforcement learning from human feedback with macro actions</b></i>, Yekun Chai, Haoran Sun, Huang Fang, Shuohuan Wang, Yu Sun, Hua Wu, <a href="https://arxiv.org/abs/2410.02743" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.10-red" alt="arXiv Badge"></a>
+    <a href="https://github.com/ernie-research/MA-RLHF" target="_blank">
+        <img src="https://img.shields.io/github/stars/ernie-research/MA-RLHF.svg?style=social" alt="GitHub stars">
+    </a>
+</li>
+<li><i><b>ClarifyGPT: A framework for enhancing LLM-based code generation via requirements clarification</b></i>, Fangwen Mu, Lin Shi, Song Wang, Zhuohao Yu, Binquan Zhang, ChenXue Wang, Shichao Liu, Qing Wang, <a href="https://dl.acm.org/doi/10.1145/3660810" target="_blank"><img src="https://img.shields.io/badge/ACM-FSE'24-blue" alt="ACM Badge"></a></li>
+<li><i><b>PPO: Proximal Policy Optimization Algorithms</b></i>, John Schulman, Filip Wolski, Prafulla Dhariwal, Alec Radford, Oleg Klimov, <a href="https://arxiv.org/abs/1707.06347" target="_blank"><img src="https://img.shields.io/badge/arXiv-2017.07-red" alt="arXiv Badge"></a></li>
+<li><i><b>Post-training large language models via reinforcement learning from self-feedback</b></i>, Carel van Niekerk, Renato Vukovic, Benjamin Matthias Ruppik, Hsien-chin Lin, Milica Gašić, <a href="https://arxiv.org/abs/2507.21931v1" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.07-red" alt="arXiv Badge"></a></li>
+<li><i><b>History-aware cross-attention reinforcement: Self-supervised multi-turn and chain-of-thought fine-tuning with vLLM </b></i>, Andrew Kiruluta, Andreas Lemos, Priscilla Burity, <a href="https://arxiv.org/abs/2506.11108" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.06-red" alt="arXiv Badge"></a></li>
+</ul>
+
+
+
+
 ### 🔁 Self-Refinement Feedback
+
+<ul>
+<li><i><b>CRITIC: Large language models can self-correct with tool-interactive critiquing</b></i>, Zhibin Gou, Zhihong Shao, Yeyun Gong, Yelong Shen, Yujiu Yang, Nan Duan, Weizhu Chen, <a href="https://arxiv.org/abs/2305.11738" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.05-red" alt="arXiv Badge"></a></li>
+<li><i><b>BioAgents: Democratizing bioinformatics analysis with multi-agent systems</b></i>, Nikita Mehandru, Amanda K. Hall, Olesya Melnichenko, Yulia Dubinina, Daniel Tsirulnikov, David Bamman, Ahmed Alaa, Scott Saponas, Venkat S. Malladi, <a href="https://arxiv.org/abs/2501.06314v1" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Self-organized agents: A LLM multi-agent framework toward ultra large-scale code generation and optimization</b></i>, Yoichi Ishibashi, Yoshimasa Nishimura, <a href="https://arxiv.org/abs/2404.02183" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.04-red" alt="arXiv Badge"></a>
+    <a href="https://github.com/tsukushiAI/self-organized-agent" target="_blank">
+        <img src="https://img.shields.io/github/stars/tsukushiAI/self-organized-agent.svg?style=social" alt="GitHub stars">
+    </a>
+</li>
+<li><i><b>Multi-agent collaboration: Harnessing the power of intelligent LLM agents</b></i>, Yashar Talebirad, Amirhossein Nadiri, <a href="https://arxiv.org/abs/2306.03314v1" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.06-red" alt="arXiv Badge"></a></li>
+<li><i><b>LLM-Agent-UMF: LLM-based agent unified modeling framework for seamless integration of multi active/passive core-agents</b></i>, Amine Ben Hassouna, Hana Chaari, Ines Belhaj, <a href="https://arxiv.org/abs/2409.11393" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.09-red" alt="arXiv Badge"></a></li>
+<li><i><b>SWE-Search: Enhancing software agents with Monte Carlo Tree Search and iterative refinement</b></i>, Antonis Antoniades, Albert Örwall, Kexun Zhang, Yuxi Xie, Anirudh Goyal, W. Wang, <a href="https://arxiv.org/abs/2410.20285" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.10-red" alt="arXiv Badge"></a>
+    <a href="https://github.com/aorwall/moatless-tree-search" target="_blank">
+        <img src="https://img.shields.io/github/stars/aorwall/moatless-tree-search.svg?style=social" alt="GitHub stars">
+    </a>
+</li>
+<li><i><b>N-Critics: Self-refinement of large language models with ensemble of critics</b></i>, Sajad Mousavi, Ricardo Luna Gutiérrez, Desik Rengarajan, Vineet Gundecha, Ashwin Ramesh Babu, Avisek Naug, Antonio Guillen-Perez, S. Sarkar, <a href="https://arxiv.org/abs/2310.18679" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.10-red" alt="arXiv Badge"></a></li>
+<li><i><b>Self-review framework for enhancing instruction following capability of LLM</b></i>, Sihyun Park, <a href="https://arxiv.org/abs/2507.05598" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.07-red" alt="arXiv Badge"></a></li>
+<li><i><b>SAMULE: Self-learning agents enhanced by multi-level reflection</b></i>, Yubin Ge, Salvatore Romeo, Jason Cai, Monica Sunkara, Yi Zhang, <a href="https://arxiv.org/abs/2509.20562" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.09-red" alt="arXiv Badge"></a></li>
+<li><i><b>Reflexion: Language agents with verbal reinforcement learning</b></i>, Noah Shinn, Federico Cassano, Beck Labash, A. Gopinath, Karthik Narasimhan, Shunyu Yao, <a href="https://arxiv.org/abs/2303.11366" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.03-red" alt="arXiv Badge"></a>
+    <a href="https://github.com/noahshinn/reflexion" target="_blank">
+        <img src="https://img.shields.io/github/stars/noahshinn/reflexion.svg?style=social" alt="GitHub stars">
+    </a>
+</li>
+</ul>
+
+
+
+
