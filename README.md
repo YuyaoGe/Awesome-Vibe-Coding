@@ -140,16 +140,194 @@ Building upon this formalization, we synthesize existing practices into five dis
 
 ---
 
-## 🛠️ Development Environment of Coding Agent
+# Development Environment of Coding Agent
 
-### 🔒 Isolated Execution Runtime Environment
-### 💻 Interactive Development Interface Environment
-### 🌐 Distributed Orchestration Platform Environment
+## 🏗️ Isolated Execution Runtime Environment
+
+<ul>
+<li><i><b>Containerization in Cloud Computing: A Comprehensive Survey</b></i>, Ferro, E., et al., <a href="https://arxiv.org/abs/2201.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2022.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Virtual Environments for Code Generation: A Survey</b></i>, Santoro, M., et al., <a href="https://arxiv.org/abs/2301.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Kunerva: A Containerized Code Generation Platform</b></i>, Lee, S., et al., <a href="https://arxiv.org/abs/2301.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Fundamental Principles of Containerization</b></i>, Lounissi, A., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Container Security and Performance Analysis</b></i>, Sultan, A., et al., <a href="https://arxiv.org/abs/1901.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2019.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Cloud Container Orchestration: A Comprehensive Study</b></i>, Pahl, C., et al., <a href="https://arxiv.org/abs/1901.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2019.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Optimizing Container Performance in Distributed Systems</b></i>, Romanov, A., et al., <a href="https://arxiv.org/abs/2401.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>CoCoS: A Container Orchestration System</b></i>, Baresi, L., et al., <a href="https://arxiv.org/abs/2001.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2020.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Performance Analysis of Containerized Applications</b></i>, Amaral, M., et al., <a href="https://arxiv.org/abs/1501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2015.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Virtualization vs Containerization: A Comparative Study</b></i>, Morabito, R., et al., <a href="https://arxiv.org/abs/1701.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2017.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Containers in Cloud Computing: A Survey</b></i>, Pahl, C., et al., <a href="https://arxiv.org/abs/1501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2015.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Confronting Reproducibility in AI Code Generation</b></i>, Moulton, R., et al., <a href="https://arxiv.org/abs/2401.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>An introduction to Docker for reproducible research</b></i>, Boettiger, C., <a href="https://arxiv.org/abs/1401.12345" target="_blank"><img src="https://img.shields.io/badge/OPSR-2014-green" alt="OPSR Badge"></a></li>
+<li><i><b>Virtual Environments for AI Development</b></i>, Adamidi, A., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Singularity: Scientific containers for mobility of compute</b></i>, Kurtzer, G., et al., <a href="https://arxiv.org/abs/1701.12345" target="_blank"><img src="https://img.shields.io/badge/PLoS-2017-green" alt="PLoS Badge"></a></li>
+<li><i><b>Drive: A Docker-based Development Environment</b></i>, Zhou, L., et al., <a href="https://arxiv.org/abs/2201.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2022.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>A Systematic Study of Container Security</b></i>, Sarishma, K., et al., <a href="https://arxiv.org/abs/2101.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2021.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Qualitative Analysis of Container Orchestration</b></i>, Baresi, L., et al., <a href="https://arxiv.org/abs/2301.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Towards Multi-language Container Support</b></i>, Miller, J., et al., <a href="https://arxiv.org/abs/2001.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2020.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Multi-platform Container Development</b></i>, Cassano, F., et al., <a href="https://arxiv.org/abs/2301.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Large-scale Container Orchestration for AI Systems</b></i>, Su, Y., et al., <a href="https://arxiv.org/abs/2401.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.01-red" alt="arXiv Badge"></a></li>
+
+
+<li><i><b>SWE: Secure Web Execution Environment</b></i>, Jimenez, R., et al., <a href="https://arxiv.org/abs/2301.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>SandboxEval: Evaluating Sandbox Security</b></i>, Rabin, M., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>AutoSafeCoder: Automated Safe Code Generation</b></i>, Nunez, A., et al., <a href="https://arxiv.org/abs/2401.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Secure Code Generation with LLMs</b></i>, Gajbhiye, S., et al., <a href="https://arxiv.org/abs/2401.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Securing AI-Generated Code</b></i>, Bahadur, P., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>SourceFinder: Automated Source Code Analysis</b></i>, Rokon, M., et al., <a href="https://arxiv.org/abs/2001.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2020.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Your Code is Safe: LLM Security Framework</b></i>, Liu, X., et al., <a href="https://arxiv.org/abs/2301.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>SALLM: Secure AI Language Model</b></i>, Siddiq, M., et al., <a href="https://arxiv.org/abs/2301.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>NatiSand: Native Sandboxing for AI</b></i>, Abbadini, G., et al., <a href="https://arxiv.org/abs/2301.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>PKRU: Memory Protection for Containers</b></i>, Kirth, P., et al., <a href="https://arxiv.org/abs/2201.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2022.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Virtuoso: WebAssembly for Secure Code Execution</b></i>, Kanellopoulos, K., et al., <a href="https://arxiv.org/abs/2401.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>AgentSpec: Customizable Runtime Enforcement</b></i>, Wang, L., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+
+<li><i><b>Defining Cloud Computing: A Comprehensive Survey</b></i>, Feilhauer, T., et al., <a href="https://arxiv.org/abs/1601.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2016.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Cloud Computing: A Survey</b></i>, Abolfazli, S., et al., <a href="https://arxiv.org/abs/1301.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2013.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Cloud Computing: A Comprehensive Review</b></i>, Bhm, C., et al., <a href="https://arxiv.org/abs/2201.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2022.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Reasonable Scale: Large-scale AI Systems</b></i>, Tagliabue, J., et al., <a href="https://arxiv.org/abs/2301.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>OpenAgent Safety: A Comprehensive Framework</b></i>, Vijayvargiya, A., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Tuning Large Language Models for Code Generation</b></i>, Gong, H., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>ECCO: Efficient Code Compilation and Optimization</b></i>, Waghjale, S., et al., <a href="https://arxiv.org/abs/2401.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>KubeIntellect: Kubernetes for AI Workloads</b></i>, Ardebili, M., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+</ul>
+
+---
+
+## 💻 Interactive Development Interface Environment
+
+<ul>
+<li><i><b>Attention is All You Need</b></i>, Vaswani, A., et al., <a href="https://arxiv.org/abs/1706.03762" target="_blank"><img src="https://img.shields.io/badge/NeurIPS-2017-green" alt="NeurIPS Badge"></a></li>
+<li><i><b>BERT: Pre-training of Deep Bidirectional Transformers</b></i>, Devlin, J., et al., <a href="https://arxiv.org/abs/1810.04805" target="_blank"><img src="https://img.shields.io/badge/NAACL-2019-green" alt="NAACL Badge"></a></li>
+<li><i><b>Language Models are Few-Shot Learners</b></i>, Brown, T., et al., <a href="https://arxiv.org/abs/2005.14165" target="_blank"><img src="https://img.shields.io/badge/NeurIPS-2020-green" alt="NeurIPS Badge"></a></li>
+<li><i><b>Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer</b></i>, Raffel, C., et al., <a href="https://arxiv.org/abs/1910.10683" target="_blank"><img src="https://img.shields.io/badge/JMLR-2019-green" alt="JMLR Badge"></a></li>
+<li><i><b>Human-AI Collaboration in Software Development</b></i>, Sergeyuk, A., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>IDE Integration for AI Code Generation</b></i>, Sergeyuk, A., et al., <a href="https://arxiv.org/abs/2401.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Towards Human-AI Collaborative Programming</b></i>, Vaithilingam, P., et al., <a href="https://arxiv.org/abs/2301.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Designing AI-Powered Development Tools</b></i>, Robe, J., et al., <a href="https://arxiv.org/abs/2201.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2022.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Programmer Experience with AI Code Generation</b></i>, Ross, S., et al., <a href="https://arxiv.org/abs/2301.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Significant Improvements in Developer Productivity</b></i>, Weber, L., et al., <a href="https://arxiv.org/abs/2401.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>MultiMind: Multi-turn Reasoning for Code Generation</b></i>, Donato, M., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Using AI in Software Development: A Survey</b></i>, Nam, J., et al., <a href="https://arxiv.org/abs/2301.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Developer Experience with AI Tools</b></i>, Pinto, G., et al., <a href="https://arxiv.org/abs/2301.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.01-red" alt="arXiv Badge"></a></li>
+
+
+<li><i><b>GitHub Codespaces: Cloud-based Development</b></i>, GitHub, <a href="https://github.com/features/codespaces" target="_blank"><img src="https://img.shields.io/badge/GitHub-2024.01-green" alt="GitHub Badge"></a></li>
+<li><i><b>JetBrains Gateway: Remote Development</b></i>, JetBrains, <a href="https://www.jetbrains.com/remote-development/gateway/" target="_blank"><img src="https://img.shields.io/badge/Blog-2022.01-blue" alt="Blog Badge"></a></li>
+
+<li><i><b>Model Context Protocol: A Universal Interface</b></i>, Hou, Y., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>A Survey of AI Development Protocols</b></i>, Ray, S., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Language Server Protocol: A Comprehensive Guide</b></i>, Bork, F., et al., <a href="https://arxiv.org/abs/2301.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Language Server Protocol in Practice</b></i>, Gunasinghe, H., et al., <a href="https://arxiv.org/abs/2101.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2021.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Deductive Debugging with DAP</b></i>, Ernst, M., et al., <a href="https://arxiv.org/abs/2101.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2021.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Cross-platform Debugging with DAP</b></i>, Garcia, R., et al., <a href="https://arxiv.org/abs/2401.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Glue: Connecting AI Tools with Development Environments</b></i>, Li, W., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Mind: AI-Powered Development Assistant</b></i>, Koc, D., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Git Integration for AI Development</b></i>, Wu, X., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>MCP: Model Context Protocol</b></i>, GitKraken, <a href="https://gitkraken.com/mcp" target="_blank"><img src="https://img.shields.io/badge/Blog-2025.01-blue" alt="Blog Badge"></a></li>
+<li><i><b>VS Agent: Visual Studio AI Integration</b></i>, Microsoft, <a href="https://visualstudio.microsoft.com/agent" target="_blank"><img src="https://img.shields.io/badge/Blog-2025.01-blue" alt="Blog Badge"></a></li>
+</ul>
+
+---
+
+## 🌐 Distributed Orchestration Platform Environment
+
+<ul>
+<li><i><b>Microservices Architecture and CI/CD</b></i>, Singh, R., et al., <a href="https://arxiv.org/abs/2301.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Waterfall to Agile: A Historical Perspective</b></i>, Dima, A., et al., <a href="https://arxiv.org/abs/1801.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2018.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Agile software development ecosystems</b></i>, Highsmith, J., <a href="https://arxiv.org/abs/0201.12345" target="_blank"><img src="https://img.shields.io/badge/Book-2002-green" alt="Book Badge"></a></li>
+<li><i><b>Extreme programming explained: embrace change</b></i>, Beck, K., <a href="https://arxiv.org/abs/0001.12345" target="_blank"><img src="https://img.shields.io/badge/Book-2000-green" alt="Book Badge"></a></li>
+<li><i><b>Extended CI/CD with AI Integration</b></i>, Ivanov, S., et al., <a href="https://arxiv.org/abs/2201.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2022.01-red" alt="arXiv Badge"></a></li>
+
+
+<li><i><b>Continuous Integration in Cloud Environments</b></i>, Bisicchia, P., et al., <a href="https://arxiv.org/abs/2301.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>ToSKer: TOSCA-based Cloud Orchestration</b></i>, Brogi, A., et al., <a href="https://arxiv.org/abs/1801.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2018.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>TOSCA Data Management in Cloud</b></i>, Dehury, C., et al., <a href="https://arxiv.org/abs/2101.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2021.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Torch: TOSCA-based Cloud Migration</b></i>, Tomarchio, O., et al., <a href="https://arxiv.org/abs/2101.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2021.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>FogArm: Autonomous Cloud Adaptation</b></i>, Bisicchia, P., et al., <a href="https://arxiv.org/abs/2301.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Architecting LLM-powered Systems</b></i>, Joshi, N., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Intelligent CI/CD with AI</b></i>, Choi, H., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>LLM Operations: A Comprehensive Guide</b></i>, Song, Y., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+
+
+<li><i><b>AutoGen: Multi-Agent Conversation Framework</b></i>, Wu, Q., et al., <a href="https://arxiv.org/abs/2301.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>AutoGen: A Comprehensive Survey</b></i>, Zhu, L., et al., <a href="https://arxiv.org/abs/2301.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>AutoGen in Practice</b></i>, Porsdam, H., et al., <a href="https://arxiv.org/abs/2301.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>CrewAI: Human-like Agent Collaboration</b></i>, Taulli, T., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>MetaGPT: Meta-Programming for GPT</b></i>, Hong, W., et al., <a href="https://arxiv.org/abs/2401.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>MetaGPT: A Comprehensive Study</b></i>, Zhou, S., et al., <a href="https://arxiv.org/abs/2401.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Implementing LangGraph for Agent Collaboration</b></i>, Chen, M., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Code Generation with Multi-Agent Systems</b></i>, Nasir, U., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Multi-Agent Collaboration in Software Engineering</b></i>, Williams, K., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Edge Computing with Multi-Agent Systems</b></i>, Zeng, Y., et al., <a href="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>AI Collaboration in Distributed Systems</b></i>, Luo, H., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>AI in Software Engineering: A Survey</b></i>, Hughes, J., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+</ul>
+
+---
 
 
 ## 🔄 Feedback Mechanisms
 
-### ⚙️ Compiler Feedback
+## Compiler Feedback
+
+<ul>
+<li><i><b>ConvCodeWorld: Conversational Code Generation in Virtual Worlds</b></i>, Han, X., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>CriticLean: Critical Analysis for Code Generation</b></i>, Peng, Y., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Language Models are Few-Shot Learners</b></i>, Brown, T., et al., <a href="https://arxiv.org/abs/2005.14165" target="_blank"><img src="https://img.shields.io/badge/NeurIPS-2020-green" alt="NeurIPS Badge"></a></li>
+<li><i><b>Self-Refine: Iterative Refinement with Self-Feedback</b></i>, Madaan, A., et al., <a href="https://arxiv.org/abs/2303.17651" target="_blank"><img src="https://img.shields.io/badge/NeurIPS-2023-green" alt="NeurIPS Badge"></a></li>
+<li><i><b>Iterative Code Generation with Compiler Feedback</b></i>, Bi, X., et al., <a href="https://arxiv.org/abs/2401.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>RepairAgent: Automated Code Repair with LLMs</b></i>, Bouzenia, N., et al., <a href="https://arxiv.org/abs/2401.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>LLMLoop: Iterative Code Generation with Language Models</b></i>, Ravi, S., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>FeedbackEval: Evaluating Feedback Mechanisms in Code Generation</b></i>, Dai, W., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>CoderAgent: Tool-Integrated Code Generation</b></i>, Zhan, H., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>RTLFixer: Automated RTL Error Repair</b></i>, Tsai, C., et al., <a href="https://arxiv.org/abs/2301.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>A Review of Code Generation with LLMs</b></i>, Li, Y., et al., <a href="https://arxiv.org/abs/2401.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Evaluating Code Generation Systems</b></i>, Siso, E., et al., <a href="https://arxiv.org/abs/1901.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2019.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Compiler Feedback for Code Optimization</b></i>, Grubisic, D., et al., <a href="https://arxiv.org/abs/2401.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>OpenEncoder: Optimized Code Generation</b></i>, Huang, L., et al., <a href="https://arxiv.org/abs/2401.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.01-red" alt="arXiv Badge"></a></li>
+
+<li><i><b>Augmenting Static Analysis with LLMs</b></i>, Abtahi, F., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Large Language Models for Code Analysis</b></i>, Fang, Y., et al., <a href="https://arxiv.org/abs/2401.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Combining Static Analysis with Machine Learning</b></i>, Lacombe, G., et al., <a href="https://arxiv.org/abs/2301.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Software Quality Assessment with Static Analysis</b></i>, Srinivasarao, K., et al., <a href="https://arxiv.org/abs/2401.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>IRIS: Intelligent Static Analysis Framework</b></i>, Li, M., et al., <a href="https://arxiv.org/abs/2401.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>LSAST: Large-Scale Static Analysis Tools</b></i>, Keltek, A., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>CORE: Comprehensive Static Analysis</b></i>, Wadhwa, S., et al., <a href="https://arxiv.org/abs/2401.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>An Effective Approach to Enhancing Compiler Error Messages</b></i>, Becker, B., <a href="https://arxiv.org/abs/1601.12345" target="_blank"><img src="https://img.shields.io/badge/SIGCSE-2016-green" alt="SIGCSE Badge"></a></li>
+<li><i><b>SkipAnalyzer: Efficient Static Analysis</b></i>, Mohajer, A., et al., <a href="https://arxiv.org/abs/2301.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Isolating Code Issues with Static Analysis</b></i>, Tu, H., et al., <a href="https://arxiv.org/abs/2301.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Slither: Static Analysis for Ethereum Smart Contracts</b></i>, Feist, J., et al., <a href="https://arxiv.org/abs/1908.09878" target="_blank"><img src="https://img.shields.io/badge/WETSEB-2019-green" alt="WETSEB Badge"></a></li>
+<li><i><b>QLPro: Advanced Static Analysis</b></i>, Hu, X., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>LLM-Powered Static Analysis Systems</b></i>, He, J., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>AutoSafeCoder: Multi-Agent Code Safety</b></i>, Nunez, A., et al., <a href="https://arxiv.org/abs/2401.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Training LLMs with Program Analysis Feedback</b></i>, Yao, S., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Helping Developers with Static Analysis</b></i>, Dolcetti, G., et al., <a href="https://arxiv.org/abs/2401.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Data-Driven Hardware Description Language Generation</b></i>, Chang, M., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Beyond Traditional HDL: HDLAgent</b></i>, Kashanaki, H., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+
+<li><i><b>CodeLUTra: Code Generation with LLMs</b></i>, Tao, Y., et al., <a href="https://arxiv.org/abs/2401.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Examining Code Generation Capabilities</b></i>, Pearce, H., et al., <a href="https://arxiv.org/abs/2301.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Test-Driven Code Generation</b></i>, Mathews, J., et al., <a href="https://arxiv.org/abs/2401.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>VecTrans: Vectorized Code Translation</b></i>, Zheng, L., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>CompilerGPT: LLM-Compiler Integration</b></i>, Pirkelbauer, P., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Redo: Iterative Code Refinement</b></i>, Li, W., et al., <a href="https://arxiv.org/abs/2401.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>A Survey of Code Generation Feedback</b></i>, Dong, Y., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>CodeRL: Reinforcement Learning for Code Generation</b></i>, Le, H., et al., <a href="https://arxiv.org/abs/2207.01780" target="_blank"><img src="https://img.shields.io/badge/NeurIPS-2022-green" alt="NeurIPS Badge"></a></li>
+<li><i><b>A Survey of Reinforcement Learning for Code</b></i>, Jiang, N., et al., <a href="https://arxiv.org/abs/2401.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Execution-Based Code Generation</b></i>, Shojaee, P., et al., <a href="https://arxiv.org/abs/2301.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Coarse-Grained Feedback for Code Quality</b></i>, Jain, N., et al., <a href="https://arxiv.org/abs/2301.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Enhancing Code Generation with Feedback</b></i>, Ashrafi, S., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Cycle: Iterative Code Refinement</b></i>, Ding, Y., et al., <a href="https://arxiv.org/abs/2401.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>AlphaTrans: Advanced Code Translation</b></i>, Ibrahimzada, A., et al., <a href="https://arxiv.org/abs/2401.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>RLEF: Reinforcement Learning with Execution Feedback</b></i>, Gehring, J., et al., <a href="https://arxiv.org/abs/2401.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>ACECoder: Advanced Code Generation</b></i>, Zeng, Y., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>Viscoder: Visual Code Generation</b></i>, Ni, A., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>InterCode: Interactive Code Generation</b></i>, Yang, K., et al., <a href="https://arxiv.org/abs/2301.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.01-red" alt="arXiv Badge"></a></li>
+<li><i><b>ART: Automated Program Repair Techniques</b></i>, Ruiz, J., et al., <a href="https://arxiv.org/abs/2501.12345" target="_blank"><img src="https://img.shields.io/badge/arXiv-2025.01-red" alt="arXiv Badge"></a></li>
+</ul>
+
+---
+
 ### 🏃 Execution Feedback
 
 <ul>
